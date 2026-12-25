@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exidian.vercel.app/sitemap.xml
